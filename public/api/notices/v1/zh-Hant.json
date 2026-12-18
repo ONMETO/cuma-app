@@ -1,51 +1,8 @@
 {
   "schemaVersion": 1,
-  "revision": "2026.12.18.1",
+  "revision": "2026.12.18.2",
   "language": "zh-Hant",
   "notices": [
-    {
-      "id": "wn_2_7_0_main",
-      "releaseVersion": "2.7.0",
-      "publishedAt": "2026-12-18T00:00:00Z",
-      "tier": "p0",
-      "displayStyle": "bottom_sheet",
-      "priority": 500,
-      "minAppVersion": "2.7.0",
-      "maxAppVersion": "2.99.99",
-      "startAt": "2026-12-18T00:00:00Z",
-      "endAt": "2027-06-20T00:00:00Z",
-      "showInChangelog": true,
-      "audience": "upgraded_users",
-      "contextAnchor": null,
-      "requiresDismissed": [],
-      "title": "Bagel 2.7 全新升級",
-      "subtitle": "更順手的聆聽、探索與個人化體驗。",
-      "items": [
-        {
-          "sfSymbol": "sparkles",
-          "accentHex": "007AFF",
-          "title": "應用內更新日誌",
-          "description": "在設定頁隨時回顧每個版本的新功能與細節改進。"
-        },
-        {
-          "sfSymbol": "text.bubble",
-          "accentHex": "34C759",
-          "title": "場景化輕量引導",
-          "description": "新功能僅在對應使用場景中輕柔提示，不打斷你的聆聽節奏。"
-        },
-        {
-          "sfSymbol": "bolt.fill",
-          "accentHex": "FF9500",
-          "title": "流暢度與穩定性提升",
-          "description": "進一步最佳化封面載入速度、動畫過場與深淺色顯示一致性。"
-        }
-      ],
-      "primaryCTA": {
-        "label": "繼續",
-        "action": "dismiss"
-      },
-      "secondaryCTA": null
-    },
     {
       "id": "log_2_7_0_perf",
       "releaseVersion": "2.7.0",

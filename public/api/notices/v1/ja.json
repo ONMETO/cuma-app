@@ -1,51 +1,8 @@
 {
   "schemaVersion": 1,
-  "revision": "2026.12.18.1",
+  "revision": "2026.12.18.2",
   "language": "ja",
   "notices": [
-    {
-      "id": "wn_2_7_0_main",
-      "releaseVersion": "2.7.0",
-      "publishedAt": "2026-12-18T00:00:00Z",
-      "tier": "p0",
-      "displayStyle": "bottom_sheet",
-      "priority": 500,
-      "minAppVersion": "2.7.0",
-      "maxAppVersion": "2.99.99",
-      "startAt": "2026-12-18T00:00:00Z",
-      "endAt": "2027-06-20T00:00:00Z",
-      "showInChangelog": true,
-      "audience": "upgraded_users",
-      "contextAnchor": null,
-      "requiresDismissed": [],
-      "title": "Bagel 2.7 の新機能",
-      "subtitle": "よりスムーズな音楽体験と心地よい操作感をお届けします。",
-      "items": [
-        {
-          "sfSymbol": "sparkles",
-          "accentHex": "007AFF",
-          "title": "アプリ内アップデート履歴",
-          "description": "設定画面からいつでも各バージョンの新機能や改善点を確認できます。"
-        },
-        {
-          "sfSymbol": "text.bubble",
-          "accentHex": "34C759",
-          "title": "シーンに合わせたヒント表示",
-          "description": "必要な場面だけでさりげなく案内し、再生を妨げません。"
-        },
-        {
-          "sfSymbol": "bolt.fill",
-          "accentHex": "FF9500",
-          "title": "パフォーマンスと品質の向上",
-          "description": "アートワーク読み込みの高速化やアニメーション、安定性を改善しました。"
-        }
-      ],
-      "primaryCTA": {
-        "label": "続ける",
-        "action": "dismiss"
-      },
-      "secondaryCTA": null
-    },
     {
       "id": "log_2_7_0_perf",
       "releaseVersion": "2.7.0",

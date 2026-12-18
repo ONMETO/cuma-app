@@ -1,51 +1,8 @@
 {
   "schemaVersion": 1,
-  "revision": "2026.12.18.1",
+  "revision": "2026.12.18.2",
   "language": "ko",
   "notices": [
-    {
-      "id": "wn_2_7_0_main",
-      "releaseVersion": "2.7.0",
-      "publishedAt": "2026-12-18T00:00:00Z",
-      "tier": "p0",
-      "displayStyle": "bottom_sheet",
-      "priority": 500,
-      "minAppVersion": "2.7.0",
-      "maxAppVersion": "2.99.99",
-      "startAt": "2026-12-18T00:00:00Z",
-      "endAt": "2027-06-20T00:00:00Z",
-      "showInChangelog": true,
-      "audience": "upgraded_users",
-      "contextAnchor": null,
-      "requiresDismissed": [],
-      "title": "Bagel 2.7 새로운 기능",
-      "subtitle": "더 매끄러운 감상과 깔끔한 사용 경험을 만나보세요.",
-      "items": [
-        {
-          "sfSymbol": "sparkles",
-          "accentHex": "007AFF",
-          "title": "앱 내 업데이트 기록",
-          "description": "설정에서 언제든지 각 버전의 새로운 기능과 개선 사항을 다시 확인할 수 있습니다."
-        },
-        {
-          "sfSymbol": "text.bubble",
-          "accentHex": "34C759",
-          "title": "상황별 가벼운 안내",
-          "description": "재생을 방해하지 않고 꼭 필요한 순간에만 유용한 팁을 보여줍니다."
-        },
-        {
-          "sfSymbol": "bolt.fill",
-          "accentHex": "FF9500",
-          "title": "성능 및 안정성 개선",
-          "description": "더 빠른 아트워크 로딩과 부드러운 화면 전환, 안정성을 강화했습니다."
-        }
-      ],
-      "primaryCTA": {
-        "label": "계속",
-        "action": "dismiss"
-      },
-      "secondaryCTA": null
-    },
     {
       "id": "log_2_7_0_perf",
       "releaseVersion": "2.7.0",

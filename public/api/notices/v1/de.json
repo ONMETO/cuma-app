@@ -1,51 +1,8 @@
 {
   "schemaVersion": 1,
-  "revision": "2026.12.18.1",
+  "revision": "2026.12.18.2",
   "language": "de",
   "notices": [
-    {
-      "id": "wn_2_7_0_main",
-      "releaseVersion": "2.7.0",
-      "publishedAt": "2026-12-18T00:00:00Z",
-      "tier": "p0",
-      "displayStyle": "bottom_sheet",
-      "priority": 500,
-      "minAppVersion": "2.7.0",
-      "maxAppVersion": "2.99.99",
-      "startAt": "2026-12-18T00:00:00Z",
-      "endAt": "2027-06-20T00:00:00Z",
-      "showInChangelog": true,
-      "audience": "upgraded_users",
-      "contextAnchor": null,
-      "requiresDismissed": [],
-      "title": "Neu in Bagel 2.7",
-      "subtitle": "Noch flüssiger hören und entdecken auf jedem Bildschirm.",
-      "items": [
-        {
-          "sfSymbol": "sparkles",
-          "accentHex": "007AFF",
-          "title": "Änderungsprotokoll in der App",
-          "description": "Sieh dir alle neuen Funktionen und Verbesserungen jederzeit direkt in den Einstellungen an."
-        },
-        {
-          "sfSymbol": "text.bubble",
-          "accentHex": "34C759",
-          "title": "Kontextbezogene Hinweise",
-          "description": "Hilfreiche Tipps erscheinen genau dort, wo du sie brauchst – ohne die Wiedergabe zu stören."
-        },
-        {
-          "sfSymbol": "bolt.fill",
-          "accentHex": "FF9500",
-          "title": "Leistung & Feinschliff",
-          "description": "Schnelleres Laden von Covern, weichere Übergänge und höhere Stabilität."
-        }
-      ],
-      "primaryCTA": {
-        "label": "Weiter",
-        "action": "dismiss"
-      },
-      "secondaryCTA": null
-    },
     {
       "id": "log_2_7_0_perf",
       "releaseVersion": "2.7.0",

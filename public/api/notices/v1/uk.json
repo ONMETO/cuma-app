@@ -1,51 +1,8 @@
 {
   "schemaVersion": 1,
-  "revision": "2026.12.18.1",
+  "revision": "2026.12.18.2",
   "language": "uk",
   "notices": [
-    {
-      "id": "wn_2_7_0_main",
-      "releaseVersion": "2.7.0",
-      "publishedAt": "2026-12-18T00:00:00Z",
-      "tier": "p0",
-      "displayStyle": "bottom_sheet",
-      "priority": 500,
-      "minAppVersion": "2.7.0",
-      "maxAppVersion": "2.99.99",
-      "startAt": "2026-12-18T00:00:00Z",
-      "endAt": "2027-06-20T00:00:00Z",
-      "showInChangelog": true,
-      "audience": "upgraded_users",
-      "contextAnchor": null,
-      "requiresDismissed": [],
-      "title": "Що нового в Bagel 2.7",
-      "subtitle": "Ще плавніше прослуховування та чистіший досвід на кожному екрані.",
-      "items": [
-        {
-          "sfSymbol": "sparkles",
-          "accentHex": "007AFF",
-          "title": "Журнал оновлень у застосунку",
-          "description": "Переглядайте всі нові функції та покращення в будь-який момент у Налаштуваннях."
-        },
-        {
-          "sfSymbol": "text.bubble",
-          "accentHex": "34C759",
-          "title": "Контекстні підказки",
-          "description": "Корисні підказки з'являються лише тоді, коли вони доречні, не перериваючи музику."
-        },
-        {
-          "sfSymbol": "bolt.fill",
-          "accentHex": "FF9500",
-          "title": "Швидкодія та стабільність",
-          "description": "Швидше завантаження обкладинок, плавніші переходи та виправлення помилок."
-        }
-      ],
-      "primaryCTA": {
-        "label": "Продовжити",
-        "action": "dismiss"
-      },
-      "secondaryCTA": null
-    },
     {
       "id": "log_2_7_0_perf",
       "releaseVersion": "2.7.0",
