@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "revision": "2026.12.18.1",
+  "defaultLanguage": "en",
+  "availableLanguages": [
+    "en",
+    "zh-Hant",
+    "ja",
+    "ko",
+    "es",
+    "fr",
+    "de",
+    "uk"
+  ],
+  "pathTemplate": "v1/{lang}.json"
+}

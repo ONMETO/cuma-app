@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "revision": "2026.12.18.1",
+  "language": "es",
+  "notices": [
+    {
+      "id": "wn_2_7_0_main",
+      "releaseVersion": "2.7.0",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "tier": "p0",
+      "displayStyle": "bottom_sheet",
+      "priority": 500,
+      "minAppVersion": "2.7.0",
+      "maxAppVersion": "2.99.99",
+      "startAt": "2026-12-18T00:00:00Z",
+      "endAt": "2027-06-20T00:00:00Z",
+      "showInChangelog": true,
+      "audience": "upgraded_users",
+      "contextAnchor": null,
+      "requiresDismissed": [],
+      "title": "Novedades en Bagel 2.7",
+      "subtitle": "Una experiencia más fluida y cuidada en cada pantalla.",
+      "items": [
+        {
+          "sfSymbol": "sparkles",
+          "accentHex": "007AFF",
+          "title": "Notas de versión integradas",
+          "description": "Consulta cada novedad y mejora en cualquier momento desde Ajustes."
+        },
+        {
+          "sfSymbol": "text.bubble",
+          "accentHex": "34C759",
+          "title": "Sugerencias contextuales",
+          "description": "Consejos útiles solo cuando los necesitas, sin interrumpir tu música."
+        },
+        {
+          "sfSymbol": "bolt.fill",
+          "accentHex": "FF9500",
+          "title": "Rendimiento y estabilidad",
+          "description": "Carga de portadas más rápida, transiciones fluidas y correcciones generales."
+        }
+      ],
+      "primaryCTA": {
+        "label": "Continuar",
+        "action": "dismiss"
+      },
+      "secondaryCTA": null
+    },
+    {
+      "id": "log_2_7_0_perf",
+      "releaseVersion": "2.7.0",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "tier": "p2",
+      "displayStyle": "inbox_only",
+      "priority": 100,
+      "minAppVersion": "2.7.0",
+      "maxAppVersion": "2.99.99",
+      "startAt": "2026-12-18T00:00:00Z",
+      "endAt": null,
+      "showInChangelog": true,
+      "audience": "all",
+      "contextAnchor": null,
+      "requiresDismissed": [],
+      "title": "Mejoras internas",
+      "subtitle": "Mayor estabilidad en la caché de portadas y ajustes en texto dinámico y modo oscuro.",
+      "items": [],
+      "primaryCTA": null,
+      "secondaryCTA": null
+    }
+  ]
+}
